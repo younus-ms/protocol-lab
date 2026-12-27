@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<!-- القالب: صفحة HTML واحدة. العناصر النائبة الثلاثة (الأنماط، المحرّك، المحطات)
+     تُستبدل وقت البناء (build.mjs) بمحتوى الملفات الفعلية. لا يوجد أي رابط خارجي:
+     لا خطوط من الإنترنت ولا مكتبات — التطبيق يعمل offline من الفلاشة. -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مختبر البروتوكولات — Protocol Lab</title>
+<meta name="description" content="مئة محطة محاكاة تفاعلية لبروتوكولات الشبكات: الرسالة بايت بايت، وآلة الحالة بتتحرك. A hundred interactive protocol stations: the message byte by byte and the state machine moving. Offline, single file, Arabic + English.">
+<style>/*{{STYLES}}*/</style>
+</head>
+<body>
+<div id="app"></div>
+<noscript><div style="padding:40px;font-family:sans-serif">This lab needs JavaScript. · هذا المختبر يحتاج تشغيل JavaScript.</div></noscript>
+<!-- المحرّك أولًا لأنه يعرّف LAB وLAB.define، والمحطات بعده تسجّل نفسها عند التحميل. -->
+<script>/*{{CORE}}*/</script>
+<script>/*{{STATIONS}}*/</script>
+<script>LAB.start();</script>
+</body>
+</html>
